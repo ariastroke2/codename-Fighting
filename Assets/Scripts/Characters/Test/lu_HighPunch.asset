@@ -14,20 +14,18 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   AttackClassType: LightUp
   Hitbox:
-    dmg: 0
-    knockback: 0
+    dmg: 5
+    forceDirection: {x: 2, y: 10}
     hitbox: {fileID: 8613660605547136968, guid: 5ca60c364dfaa3b4cb336fe151e340db, type: 3}
     offset: {x: 1, y: 2, z: -1}
     scale: {x: 1, y: 1, z: 1}
     rotation: {x: 0, y: 0, z: 0}
-  Type: 0
-  LockMovement: 1
-  Delay: 0.05
-  DurationType: 0
-  Duration: 0.2
-  EndLag: 0.05
+  DisableFriction: 0
+  DisableInput: 1
+  ResetSpeed: 1
+  DisableMovement: 1
+  AssociatedAnimation: {fileID: 0}
   SpeedType: 0
   ImpulseVector: {x: 0, y: 0, z: 0}
   Effects: []
-  SequenceType: 0
   Next: {fileID: 0}

@@ -43,7 +43,7 @@ ParticleSystem:
   m_GameObject: {fileID: 3684307954156227368}
   serializedVersion: 8
   lengthInSec: 5
-  simulationSpeed: 1
+  simulationSpeed: 2
   stopAction: 0
   cullingMode: 0
   ringBufferMode: 0
@@ -993,8 +993,8 @@ ParticleSystem:
           inWeight: 0.33333334
           outWeight: 0.33333334
         - serializedVersion: 3
-          time: 0.05202712
-          value: 0.98648643
+          time: 0.12262954
+          value: 0.4594593
           inSlope: 0.98873925
           outSlope: 0.98873925
           tangentMode: 0
@@ -1002,7 +1002,7 @@ ParticleSystem:
           inWeight: 0.33333334
           outWeight: 0.33333334
         - serializedVersion: 3
-          time: 0.08876443
+          time: 0.13584179
           value: 0
           inSlope: 1
           outSlope: 1
@@ -2030,7 +2030,7 @@ ParticleSystem:
     speedModifier:
       serializedVersion: 2
       minMaxState: 0
-      scalar: -3
+      scalar: -2
       minScalar: 1
       maxCurve:
         serializedVersion: 2

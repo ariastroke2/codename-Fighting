@@ -15,25 +15,22 @@ MonoBehaviour:
   AttackClassType: LightDash
   Hitbox:
     dmg: 1
-    knockback: 5
-    forceDirection: {x: 1, y: 0.5}
+    forceDirection: {x: 10, y: 5}
     hitbox: {fileID: 7324286873143786605, guid: 37b6bef078a1f8e4f8ef7b4f3f261c36, type: 3}
     offset: {x: 1, y: 0, z: 0}
     scale: {x: 0.5, y: 2, z: 2}
     rotation: {x: 0, y: 0, z: 0}
-  Type: 0
-  LockMovement: 0
-  Delay: 0.1
-  DurationType: 0
-  Duration: 0.3
-  EndLag: 0.2
-  SpeedType: 0
+  DisableFriction: 1
+  DisableInput: 0
+  ResetSpeed: 0
+  DisableMovement: 0
+  AssociatedAnimation: {fileID: 7400000, guid: c3cb71b2d86d7c84281ed0a803422fc9, type: 2}
+  SpeedType: 2
   ImpulseVector: {x: 30, y: 0, z: 0}
   Effects:
-  - obj: {fileID: 5602082760021540788, guid: 476dffc8d6734644fb4453920fc34a8c, type: 3}
+  - name: 
+    obj: {fileID: 5602082760021540788, guid: 476dffc8d6734644fb4453920fc34a8c, type: 3}
     offset: {x: 1, y: 0, z: 0}
     scale: {x: 1, y: 1, z: 1}
     rotation: {x: 0, y: 0, z: 0}
-    delay: 0
-  SequenceType: 0
   Next: {fileID: 0}

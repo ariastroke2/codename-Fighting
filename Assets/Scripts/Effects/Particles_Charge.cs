@@ -23,7 +23,7 @@ public class Particles_Charge : MonoBehaviour, IAttackHoldable
         _target = target;
     }
 
-    void IAttackHoldable.ReleaseAttack()
+    void IAttackHoldable.ReleaseButton()
     {
         _particles.Stop();
         _target = null;

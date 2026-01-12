@@ -13,6 +13,7 @@ public class Dpad
     public bool Right;
     public Direction xAxis;
     public Direction yAxis;
+
     public Vector2 Digitalized;
 
     List<KeyValuePair<Direction, Action>> Listeners;

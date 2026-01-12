@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ca26fbba6a609ac428f9486e83d62249, type: 3}
+  m_Name: ha_AirSmash
+  m_EditorClassIdentifier: 
+  AttackClassType: HeavyAerial
+  Hitbox:
+    dmg: 10
+    forceDirection: {x: 30, y: 30}
+    hitbox: {fileID: 8613660605547136968, guid: 5ca60c364dfaa3b4cb336fe151e340db, type: 3}
+    offset: {x: 0, y: 0, z: 0}
+    scale: {x: 5, y: 5, z: 5}
+    rotation: {x: 0, y: 0, z: 0}
+  DisableFriction: 0
+  DisableInput: 1
+  ResetSpeed: 0
+  DisableMovement: 0
+  AssociatedAnimation: {fileID: 0}
+  SpeedType: 2
+  ImpulseVector: {x: 5, y: 50, z: 0}
+  Effects:
+  - name: Explosion
+    obj: {fileID: 2519541702916711178, guid: f46ec3299f8ba054bb5df3d3d661f302, type: 3}
+    offset: {x: 0, y: 0, z: 0}
+    scale: {x: 2, y: 2, z: 2}
+    rotation: {x: 0, y: 0, z: 0}
+  Next: {fileID: 11400000, guid: 630228667d1410d4da799cd533dafc74, type: 2}

@@ -1,10 +1,3 @@
-public enum AttackInputType
-{
-    OnPress,
-    OnHold,
-    OnRelease
-}
-
 public enum AttackStrengthType
 {
     None,
@@ -12,21 +5,18 @@ public enum AttackStrengthType
     LightAttack
 }
 
-public enum AttackSequenceType
-{
-    Optional,
-    Forced
-}
-
-public enum AttackDurationType
+public enum ConditionType
 {
     UntilDurationExpires,
-    UntilTouchingGround
+    UntilTouchingGround,
+    UntilButtonRelease,
+    UntilChargeRelease,
 }
 
 public enum AttackStatus
 {
     None,
+    Execute,
     Charge,
     Windup,
     Release,
@@ -50,4 +40,11 @@ public enum SpeedType
     ConstantSpeed,
     SetSpeed,
     LowFriction
+}
+
+public enum StatusType
+{
+    Freeze,
+    Stun,
+    Drop,
 }

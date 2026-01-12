@@ -11,7 +11,6 @@ public class AttackCollection : ScriptableObject
     public Attack heavyNeutral;
     public Attack heavyUp;
     public Attack heavyDown;
-    public Attack heavySlow;
     public Attack heavyDash;
     public Attack heavyAerial;
 
